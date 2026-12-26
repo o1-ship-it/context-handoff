@@ -2,7 +2,7 @@
 
 [![Checks](https://github.com/o1-ship-it/context-handoff/actions/workflows/test.yml/badge.svg)](https://github.com/o1-ship-it/context-handoff/actions/workflows/test.yml) [![Release](https://img.shields.io/github/v/release/o1-ship-it/context-handoff?color=2563eb)](https://github.com/o1-ship-it/context-handoff/releases/latest) [![License](https://img.shields.io/badge/license-MIT-16825d)](LICENSE)
 
-[English](README.en.md) · [All six skills](https://github.com/o1-ship-it/skills) · [Design](docs/design.md)
+[English](README.en.md) · [技能合集](https://github.com/o1-ship-it/skills) · [Design](docs/design.md)
 
 **换一个新会话，继续做对下一步。** 保留最新纠正、工作断点和权限期限。给独立评审时，只选入问题、标准和原始证据。
 

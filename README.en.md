@@ -2,7 +2,7 @@
 
 [![Checks](https://github.com/o1-ship-it/context-handoff/actions/workflows/test.yml/badge.svg)](https://github.com/o1-ship-it/context-handoff/actions/workflows/test.yml) [![Release](https://img.shields.io/github/v/release/o1-ship-it/context-handoff?color=2563eb)](https://github.com/o1-ship-it/context-handoff/releases/latest) [![License](https://img.shields.io/badge/license-MIT-16825d)](LICENSE)
 
-[中文](README.md) · [All six skills](https://github.com/o1-ship-it/skills) · [Design](docs/design.md)
+[中文](README.md) · [Skills collection](https://github.com/o1-ship-it/skills) · [Design](docs/design.md)
 
 **Pick up the right next step in a fresh chat.** Keep corrections, verified checkpoints and expired permissions. Give independent reviewers only the evidence they need.
 
