@@ -1,5 +1,9 @@
 # Context Handoff
 
+> [!IMPORTANT]
+> **本项目已迁移至 [o1-ship-it/skills](https://github.com/o1-ship-it/skills)，后续维护和发布均在新仓库进行。** 本仓库已归档，以下说明仅供查阅旧版。
+> [新版使用说明](https://github.com/o1-ship-it/skills/blob/main/docs/handoff.md) · [最新发布](https://github.com/o1-ship-it/skills/releases/latest)
+
 [![Checks](https://github.com/o1-ship-it/context-handoff/actions/workflows/test.yml/badge.svg)](https://github.com/o1-ship-it/context-handoff/actions/workflows/test.yml) [![Release](https://img.shields.io/github/v/release/o1-ship-it/context-handoff?color=2563eb)](https://github.com/o1-ship-it/context-handoff/releases/latest) [![License](https://img.shields.io/badge/license-MIT-16825d)](LICENSE)
 
 [English](README.en.md) · [技能合集](https://github.com/o1-ship-it/skills) · [Design](docs/design.md)
