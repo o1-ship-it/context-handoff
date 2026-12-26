@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+dist/
+local/
+*.local.*
+*.log
+.DS_Store
+
+/experiments/
+/private/
